@@ -22,4 +22,14 @@ latest_posts:
   enabled: false
 ---
 
+<style>
+  /* Make the profile photo a bit smaller than the full column width */
+  .profile img {
+    max-width: 85%;
+    height: auto;
+    display: block;
+    margin-left: auto; /* keep it aligned to the right, matching profile.align */
+  }
+</style>
+
 I am an undergraduate student at the [University of Southern California](https://www.usc.edu/). I am interested in LLM agents and their integration into personal assistants. My recent work includes [iOSWorld](https://arxiv.org/abs/2606.09764) and [MyPCBench](https://arxiv.org/abs/2606.16748). Contact me at [akjang@usc.edu](mailto:akjang@usc.edu).
