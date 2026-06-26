@@ -1,0 +1,53 @@
+cv:
+  name: Andrew Keunwoo Jang
+  label: Researcher — AI Agents & Benchmarks
+  email: akjang@usc.edu
+  location: Los Angeles, CA
+  image: ""
+  summary: >
+    Researcher at the University of Southern California working on intelligent agents
+    that operate computers and phones, and on benchmarks for evaluating them.
+
+  social_networks:
+    - network: LinkedIn
+      username: andrew-jang-a9445b327
+    # - network: GitHub
+    #   username: TODO-your-github-username
+
+  sections:
+    Education:
+      # TODO: confirm degree, dates, and advisor.
+      - institution: University of Southern California
+        location: Los Angeles, CA, US
+        url: https://www.usc.edu/
+        area: Computer Science
+        studyType: # e.g. PhD, MS, BS — TODO fill in
+        start_date: # e.g. 2024 — TODO fill in
+        end_date: # e.g. present — TODO fill in
+
+    Publications:
+      - title: "MyPCBench: A Benchmark for Personally Intelligent Computer-Use Agents"
+        authors:
+          - Andrew Keunwoo Jang
+          - Jing Yu Koh
+          - Ruslan Salakhutdinov
+        publisher: arXiv preprint arXiv:2606.16748
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2606.16748
+        summary: A benchmark for evaluating personally intelligent computer-use agents.
+
+      - title: "iOSWorld: A Benchmark for Personally Intelligent Phone Agents"
+        authors:
+          - Andrew Keunwoo Jang
+          - M. Woodside
+          - G. Carom
+          - Jing Yu Koh
+          - Ruslan Salakhutdinov
+        publisher: arXiv preprint arXiv:2606.09764
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2606.09764
+        summary: A benchmark for evaluating personally intelligent phone agents.
+
+    Research Interests:
+      - name: AI Agents
+        keywords: "Computer-use agents, phone-automation agents, personally intelligent agents, benchmarking, evaluation"
