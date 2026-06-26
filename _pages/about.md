@@ -22,4 +22,4 @@ latest_posts:
   enabled: false
 ---
 
-I am a rising junior at the [University of Southern California](https://www.usc.edu/). I am interested in LLM agents and their integration into personal assistants. My recent work includes [iOSWorld](https://arxiv.org/abs/2606.09764) and [MyPCBench](https://arxiv.org/abs/2606.16748). Contact me at [akjang@usc.edu](mailto:akjang@usc.edu).
+I am a rising junior studying computational neuroscience at the [University of Southern California](https://www.usc.edu/). I am interested in LLM agents and their integration into personal assistants. My recent work includes [iOSWorld](https://arxiv.org/abs/2606.09764) and [MyPCBench](https://arxiv.org/abs/2606.16748). Contact me at [akjang@usc.edu](mailto:akjang@usc.edu).
