@@ -11,8 +11,8 @@ cv:
   social_networks:
     - network: LinkedIn
       username: andrew-jang-a9445b327
-    # - network: GitHub
-    #   username: TODO-your-github-username
+    - network: GitHub
+      username: JangK724
 
   sections:
     Education:
