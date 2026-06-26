@@ -34,26 +34,29 @@ Jekyll theme. This guide is written for someone new to all of this. Take it one 
 Files use a format called YAML/Markdown. The main rule: **keep the spacing/indentation
 the same as the surrounding lines**, and put text values after the colon.
 
-## 4. Preview the site on your own computer (optional but recommended)
+## 4. Preview the site on your own computer
 
-Ruby 3.x+ and ImageMagick are already installed on this machine (via Homebrew). Open the
-**Terminal** app and run:
+Good news: Ruby, ImageMagick, **and all the theme's gems are already installed** on this
+machine (in the `vendor/bundle` folder), and the build is confirmed working. You do **not**
+need to run `bundle install`. To preview, open the **Terminal** app and run:
 
 ```bash
 export PATH="/usr/local/opt/ruby/bin:$PATH"   # use the new Ruby, not the old macOS one
 cd /Users/andrew/Desktop/website
-bundle install          # first time only — downloads the theme's building blocks (~2-5 min)
-bundle exec jekyll serve # builds the site and serves it
+bundle exec jekyll serve
 ```
 
 Then open **http://localhost:4000** in your browser. Leave the command running; when you
-edit a file and save, refresh the browser to see the change. Press `Ctrl+C` to stop.
+edit a file and save, wait a second and refresh the browser to see the change.
+Press `Ctrl+C` to stop the server.
 
-> **Note:** `bundle install` needs to download from `rubygems.org`. If you ever see
-> repeated `Connection reset by peer` errors, it's a flaky network — just re-run
-> `bundle install` (it resumes where it left off) or try a different/wired network.
-> This step is only for local preview; **it has nothing to do with your live site**,
-> which is built automatically by GitHub (see DEPLOY.md).
+> **Why no `bundle install`?** Downloading from `rubygems.org` was failing on this network
+> with `Connection reset by peer` errors. As a workaround, the gems were fetched a different
+> way and are already in `vendor/bundle`, so you can skip that step entirely. If you ever
+> move this folder to a new computer and `bundle install` fails the same way, the fix is the
+> same: just retry it on a different/wired network — or copy the `vendor/bundle` folder over.
+> Either way, **this only affects local preview** — your live site is built by GitHub
+> (see DEPLOY.md) and is unaffected.
 
 ## 5. Put it online (GitHub Pages — free)
 
