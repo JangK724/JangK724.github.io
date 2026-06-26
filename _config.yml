@@ -9,8 +9,8 @@ last_name: Jang
 contact_note: >
   The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Andrew Keunwoo Jang — researcher at the University of Southern California working on
-  intelligent agents, computer-use and phone-automation agents, and benchmarks for them.
+  Andrew Keunwoo Jang, an undergraduate at the University of Southern California
+  interested in LLM agents and their integration into personal assistants.
 footer_text: >
   © Andrew Keunwoo Jang.
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the

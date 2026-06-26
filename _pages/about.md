@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Researcher, <a href='https://www.usc.edu/'>University of Southern California</a>. AI agents &amp; benchmarks.
+subtitle: Undergraduate, <a href='https://www.usc.edu/'>University of Southern California</a>. LLM agents &amp; personal assistants.
 
 profile:
   align: right
@@ -23,8 +23,4 @@ latest_posts:
   enabled: false
 ---
 
-I am a researcher at the [University of Southern California](https://www.usc.edu/), where I work on intelligent agents, AI systems that can operate computers and phones the way people do.
-
-My research focuses on building agents and the benchmarks that measure them, with an emphasis on personally intelligent agents that adapt to an individual user's context and goals. Recent projects include [MyPCBench](https://arxiv.org/abs/2606.16748), a benchmark for personally intelligent computer-use agents, and [iOSWorld](https://arxiv.org/abs/2606.09764), a benchmark for personally intelligent phone agents.
-
-You can find my work on [Google Scholar](https://scholar.google.com/citations?user=C1TUAlUAAAAJ), see my [publications](/publications/), or read my [CV](/cv/). The best way to reach me is by email at [akjang@usc.edu](mailto:akjang@usc.edu).
+I am an undergraduate student at the [University of Southern California](https://www.usc.edu/). I am interested in LLM agents and their integration into personal assistants. My recent work includes [iOSWorld](https://arxiv.org/abs/2606.09764) and [MyPCBench](https://arxiv.org/abs/2606.16748). Contact me at [akjang@usc.edu](mailto:akjang@usc.edu).
