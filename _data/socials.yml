@@ -1,11 +1,11 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF file
+# cv_pdf: /assets/pdf/cv.pdf # uncomment to show a CV download icon
 email: akjang@usc.edu # your email address
 scholar_userid: C1TUAlUAAAAJ # your Google Scholar ID
 linkedin_username: andrew-jang-a9445b327 # your LinkedIn handle (from linkedin.com/in/<handle>)
-github_username: JangK724 # your GitHub username (from github.com/<username>)
+# github_username: JangK724 # uncomment to show a GitHub icon
 # rss_icon: true # uncomment to show the RSS icon (only useful if you publish a blog)
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
