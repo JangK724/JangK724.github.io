@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: Undergraduate, <a href='https://www.usc.edu/'>University of Southern California</a>. LLM agents &amp; personal assistants.
 
 profile:
   align: right
